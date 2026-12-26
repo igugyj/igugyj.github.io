@@ -3,6 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.png" type="image/x-icon">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="refresh" content="{{delay}}; url={{target_html}}">
   <title>Redirecting... {{target_html}}</title>
@@ -145,8 +146,8 @@
 
   <script>
     setTimeout(function () {
-      location.replace({{target_js}});
-    }, {{delay_ms}});
+      location.replace({{ target_js }});
+    }, { { delay_ms } });
   </script>
 </body>
 
